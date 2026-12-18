@@ -922,3 +922,134 @@ body {
     }
 
 }
+
+
+/* HOME FULL SCREEN IMAGE SLIDER */
+
+#home {
+    width: 100%;
+    max-width: none;
+    min-height: calc(100vh - 100px);
+    margin: 0;
+    padding: 25px 0;
+    background: #f5f7fa;
+    overflow: hidden;
+}
+
+.home-gallery {
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+}
+
+.image-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.image-track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: imageMoveLeft 90s linear infinite;
+}
+
+.slide {
+    flex: 0 0 650px;
+    height: calc(100vh - 210px);
+    min-height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes imageMoveLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.image-slider:hover .image-track {
+    animation-play-state: paused;
+}
+
+/* SOCIAL MEDIA LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    min-width: 150px;
+    padding: 13px 25px;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.linkedin {
+    background: #0a66c2;
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.instagram {
+    background: #c13584;
+}
+
+.social-btn:hover {
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+    .slide {
+        flex-basis: 450px;
+        height: 55vh;
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .slide {
+        flex-basis: 280px;
+        height: 40vh;
+        min-height: 220px;
+    }
+
+    .image-track {
+        gap: 15px;
+    }
+
+    .social-links {
+        gap: 12px;
+    }
+
+    .social-btn {
+        min-width: 100px;
+        padding: 11px 15px;
+        font-size: 14px;
+    }
+}
