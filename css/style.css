@@ -1,4 +1,3 @@
-
 /* =========================================
    1. GENERAL STYLES
 ========================================= */
@@ -109,9 +108,9 @@ body {
     z-index: 1100;
 }
 
-.dropdown:hover > .dropdown-content,
-.dropdown:focus-within > .dropdown-content,
-.dropdown.open > .dropdown-content {
+.dropdown:hover>.dropdown-content,
+.dropdown:focus-within>.dropdown-content,
+.dropdown.open>.dropdown-content {
     display: block;
 }
 
@@ -785,12 +784,12 @@ body {
         padding-left: 14px;
     }
 
-    .dropdown:hover > .dropdown-content,
-    .dropdown:focus-within > .dropdown-content {
+    .dropdown:hover>.dropdown-content,
+    .dropdown:focus-within>.dropdown-content {
         display: none;
     }
 
-    .dropdown.open > .dropdown-content {
+    .dropdown.open>.dropdown-content {
         display: block;
     }
 
