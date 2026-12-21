@@ -1167,3 +1167,63 @@ body {
     }
 
 }
+
+/* Research Projects Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.research-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #333333;
+    font-size: 14px;
+    min-width: 900px;
+}
+
+.research-table th {
+    background: #073b66;
+    color: #ffffff;
+    padding: 16px 12px;
+    text-align: left;
+    font-weight: 600;
+    border: 1px solid #d5dce5;
+}
+
+.research-table td {
+    padding: 16px 12px;
+    border: 1px solid #d5dce5;
+    vertical-align: top;
+    line-height: 1.7;
+}
+
+.research-table tbody tr:nth-child(even) {
+    background: #f1f6fa;
+}
+
+.research-table tbody tr:hover {
+    background: #e4f0f8;
+    transition: 0.3s ease;
+}
+
+.research-table td strong {
+    color: #073b66;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .research-table {
+        font-size: 13px;
+    }
+
+    .research-table th,
+    .research-table td {
+        padding: 10px;
+    }
+}
