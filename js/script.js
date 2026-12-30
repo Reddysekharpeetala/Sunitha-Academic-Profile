@@ -16,11 +16,77 @@ document.addEventListener("DOMContentLoaded", function () {
         "(hover: hover) and (pointer: fine)"
     );
 
+    // Update footer year
     if (year) {
         year.textContent = new Date().getFullYear();
     }
 
-    // Close dropdowns and nested submenus
+
+    // ==========================================
+    // SUBMENU LABEL INITIALIZATION
+    // ==========================================
+
+    submenuToggles.forEach(function (button) {
+
+        const originalLabel = button.textContent
+            .trim()
+            .replace(/[▸▾]\s*$/, "")
+            .trim();
+
+        button.dataset.closedLabel = originalLabel + " ▸";
+        button.dataset.openLabel = originalLabel + " ▾";
+
+        button.textContent = button.dataset.closedLabel;
+
+    });
+
+
+
+    // Contact Form Submission
+
+    const visitorForm = document.getElementById("visitorForm");
+
+    if (visitorForm) {
+
+        visitorForm.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("visitorName").value.trim();
+            const email = document.getElementById("visitorEmail").value.trim();
+            const subject = document.getElementById("visitorSubject").value.trim();
+            const message = document.getElementById("visitorMessage").value.trim();
+            const captcha = document.getElementById("captchaAnswer").value;
+
+            if (Number(captcha) !== 28) {
+                alert("Incorrect answer. Please solve 15 + 13.");
+                return;
+            }
+
+            const mailSubject = encodeURIComponent(subject);
+
+            const mailBody = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\nMessage:\n" + message
+            );
+
+            const mailtoLink =
+                "mailto:vangalasunitha@gmail.com" +
+                "?subject=" + mailSubject +
+                "&body=" + mailBody;
+
+            window.location.href = mailtoLink;
+
+        });
+
+    }
+
+
+    // ==========================================
+    // CLOSE DROPDOWNS AND NESTED SUBMENUS
+    // ==========================================
+
     function closeDropdowns(except) {
 
         dropdowns.forEach(function (dropdown) {
@@ -52,15 +118,18 @@ document.addEventListener("DOMContentLoaded", function () {
             submenuButtons.forEach(function (button) {
 
                 button.setAttribute("aria-expanded", "false");
+                button.textContent = button.dataset.closedLabel;
 
-                button.textContent =
-                    "Research Guidance and Supervision ▸";
             });
 
         });
     }
 
-    // Close mobile navigation
+
+    // ==========================================
+    // CLOSE MOBILE NAVIGATION
+    // ==========================================
+
     function closeMobileMenu() {
 
         if (navMenu) {
@@ -72,7 +141,95 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // Display selected page
+
+    // ==========================================
+    // TEACHING MATERIALS ACCORDION
+    // ==========================================
+
+    const teachingButtons = document.querySelectorAll(
+        ".teaching-category-btn"
+    );
+
+
+    // Open or close category when clicked
+
+    teachingButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const content = button.nextElementSibling;
+
+            if (!content) return;
+
+            const isOpen = content.classList.contains("show");
+
+            content.classList.toggle("show", !isOpen);
+            button.classList.toggle("active", !isOpen);
+
+            button.setAttribute(
+                "aria-expanded",
+                String(!isOpen)
+            );
+
+        });
+
+    });
+
+
+    // Open the correct category from navigation buttons
+
+    function openTeachingCategory(targetId) {
+
+        const targetElement = document.getElementById(targetId);
+
+        if (!targetElement) return;
+
+        const category = targetElement.classList.contains(
+            "teaching-category"
+        )
+            ? targetElement
+            : targetElement.closest(".teaching-category");
+
+        if (!category) return;
+
+        const accordionButton = category.querySelector(
+            ".teaching-category-btn"
+        );
+
+        if (!accordionButton) return;
+
+        const content = accordionButton.nextElementSibling;
+
+        if (!content) return;
+
+        // Open the selected category
+
+        content.classList.add("show");
+        accordionButton.classList.add("active");
+
+        accordionButton.setAttribute(
+            "aria-expanded",
+            "true"
+        );
+
+        // Scroll to the selected category or subsection
+
+        setTimeout(function () {
+
+            targetElement.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }, 350);
+
+    }
+
+
+    // ==========================================
+    // DISPLAY SELECTED PAGE
+    // ==========================================
+
     function showPage(pageId) {
 
         const target = document.getElementById(pageId);
@@ -82,16 +239,23 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         pages.forEach(function (page) {
-            page.classList.toggle("active", page === target);
+
+            page.classList.toggle(
+                "active",
+                page === target
+            );
+
         });
 
         pageButtons.forEach(function (button) {
 
             if (button.classList.contains("nav-link")) {
+
                 button.classList.toggle(
                     "active",
                     button.dataset.page === pageId
                 );
+
             }
 
         });
@@ -103,9 +267,14 @@ document.addEventListener("DOMContentLoaded", function () {
             top: 0,
             behavior: "smooth"
         });
+
     }
 
-    // Desktop mouse navigation
+
+    // ==========================================
+    // DESKTOP MOUSE NAVIGATION
+    // ==========================================
+
     dropdowns.forEach(function (dropdown) {
 
         dropdown.addEventListener("pointerenter", function (event) {
@@ -127,6 +296,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
         });
+
 
         dropdown.addEventListener("pointerleave", function (event) {
 
@@ -157,16 +327,21 @@ document.addEventListener("DOMContentLoaded", function () {
             );
 
             submenuButtons.forEach(function (button) {
+
                 button.setAttribute("aria-expanded", "false");
-                button.textContent =
-                    "Research Guidance and Supervision ▸";
+                button.textContent = button.dataset.closedLabel;
+
             });
 
         });
 
     });
 
-    // Mobile menu button
+
+    // ==========================================
+    // MOBILE MENU BUTTON
+    // ==========================================
+
     if (menuToggle && navMenu) {
 
         menuToggle.addEventListener("click", function () {
@@ -184,7 +359,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    // Main dropdown click
+
+    // ==========================================
+    // MAIN DROPDOWN CLICK
+    // ==========================================
+
     dropdowns.forEach(function (dropdown) {
 
         const toggle = dropdown.querySelector(
@@ -215,7 +394,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-    // Nested submenu click
+
+    // ==========================================
+    // NESTED SUBMENU CLICK
+    // ==========================================
+
     submenuToggles.forEach(function (toggle) {
 
         toggle.setAttribute("aria-expanded", "false");
@@ -242,14 +425,18 @@ document.addEventListener("DOMContentLoaded", function () {
             );
 
             toggle.textContent = willOpen
-                ? "Research Guidance and Supervision ▾"
-                : "Research Guidance and Supervision ▸";
+                ? toggle.dataset.openLabel
+                : toggle.dataset.closedLabel;
 
         });
 
     });
 
-    // Page navigation buttons
+
+    // ==========================================
+    // PAGE NAVIGATION BUTTONS
+    // ==========================================
+
     pageButtons.forEach(function (button) {
 
         button.addEventListener("click", function (event) {
@@ -262,11 +449,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
             showPage(pageId);
 
+            // If this button has a Teaching Materials target,
+            // open the matching accordion category.
+
+            const teachingTarget = button.dataset.teachingTarget;
+
+            if (pageId === "teaching-materials" && teachingTarget) {
+
+                openTeachingCategory(teachingTarget);
+
+            }
+
         });
 
     });
 
-    // Close dropdowns when clicking outside navigation
+
+    // ==========================================
+    // CLOSE DROPDOWNS WHEN CLICKING OUTSIDE
+    // ==========================================
+
     document.addEventListener("click", function (event) {
 
         if (!event.target.closest(".nav-menu")) {
@@ -275,17 +477,27 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-    // Escape key closes menus
+
+    // ==========================================
+    // ESCAPE KEY CLOSES MENUS
+    // ==========================================
+
     document.addEventListener("keydown", function (event) {
 
         if (event.key === "Escape") {
+
             closeDropdowns();
             closeMobileMenu();
+
         }
 
     });
 
-    // Reset mobile navigation when returning to desktop
+
+    // ==========================================
+    // RESET MOBILE NAVIGATION ON DESKTOP
+    // ==========================================
+
     window.addEventListener("resize", function () {
 
         if (window.innerWidth > 780) {

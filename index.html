@@ -19,7 +19,7 @@
                 aria-expanded="false">☰</button>
             <nav class="nav-menu" id="navMenu">
                 <button class="nav-link active" type="button" data-page="home">HOME</button>
-                <div class="dropdown"><button class="nav-link dropdown-toggle" type="button">ABOUT ▾</button>
+                <div class="dropdown"><button class="nav-link dropdown-toggle" type="button">ABOUT</button>
                     <div class="dropdown-content">
                         <button data-page="profile">Profile</button><button
                             data-page="qualifications">Qualifications</button><button
@@ -27,7 +27,12 @@
                             data-page="specialization">Specialization</button>
                     </div>
                 </div>
-                <div class="dropdown"><button class="nav-link dropdown-toggle" type="button">PUBLICATIONS ▾</button>
+
+                <button class="nav-link" type="button" data-page="gallery">
+                    GALLERY
+                </button>
+
+                <div class="dropdown"><button class="nav-link dropdown-toggle" type="button">PUBLICATIONS</button>
                     <div class="dropdown-content" id="publicationMenu">
                         <button data-page="peer-reviewed">Peer-Reviewed Publications</button><button
                             data-page="books">Books</button><button data-page="edited-books">Edited
@@ -40,26 +45,123 @@
                     </div>
                 </div>
                 <div class="dropdown"><button class="nav-link dropdown-toggle" type="button"
-                        aria-haspopup="true">RESEARCH GROUP ▾</button>
+                        aria-haspopup="true">RESEARCH GROUP </button>
                     <div class="dropdown-content">
                         <button type="button" data-page="research-interests">Research Interests</button>
                         <div class="submenu-container"><button type="button" class="submenu-toggle"
                                 aria-expanded="false">Research Guidance and Supervision ▸</button>
                             <div class="submenu-content"><button type="button" data-page="phd-awarded">PhD Awarded –
-                                    4</button><button type="button" data-page="phd-guidance">PhD Guidance – 1</button>
+                                    4</button><button type="button" data-page="phd-guidance">nPDF Guidance – 1</button>
+                                <button type="button">PhD Pursuing Guidance – 3</button>
                             </div>
                         </div>
-                        <button type="button" data-page="research-projects">Research Projects</button><button
+                        <button type="button" data-page="research-projects">Research Projects</button>
+                        <button type="button" data-page="reviewer-activities">Reviewer Activities</button><button
                             type="button" data-page="editorial-board">Editorial Board Memberships</button><button
                             type="button" data-page="workshops-webinars">Workshops, Webinars, FDPs</button><button
-                            type="button" data-page="invited-lectures">Invited Lectures / Session Chairs</button><button
-                            type="button" data-page="reviewer-activities">Reviewer Activities</button>
+                            type="button" data-page="invited-lectures">Invited Lectures / Session Chairs</button>
+
                     </div>
                 </div>
+
+                <div class="dropdown">
+
+                    <button class="nav-link dropdown-toggle" type="button" aria-haspopup="true">
+                        TEACHING MATERIALS
+                    </button>
+
+                    <div class="dropdown-content">
+
+                        <button type="button" data-page="group-of-minerals">
+                            Group Of Minerals
+                        </button>
+
+                        <div class="submenu-container">
+
+                            <button type="button" class="submenu-toggle" aria-expanded="false">
+                                Geochemistry ▸
+                            </button>
+
+                            <div class="submenu-content">
+
+                                <button type="button" data-page="geochemistry-introduction">
+                                    Introduction
+                                </button>
+
+                                <button type="button" data-page="geochemistry-principles">
+                                    Principles
+                                </button>
+
+                            </div>
+                        </div>
+
+                        <button type="button" data-page="petrology">
+                            Petrology
+                        </button>
+
+                        <button type="button" data-page="physical-properties">
+                            Physical Properties Of Minerals
+                        </button>
+
+                    </div>
+                </div>
+
+
+
+
                 <button class="nav-link" type="button" data-page="contact">CONTACT</button>
             </nav>
         </div>
     </header>
+
+
+    <!-- Gallery Page -->
+    <section class="page" id="gallery">
+
+        <h1>Gallery</h1>
+
+        <p class="gallery-description">
+            Academic Activities, Research, Conferences and Events
+        </p>
+
+        <div class="gallery-slider">
+
+            <div class="gallery-track">
+
+                <!-- First set of images -->
+                <img src="gallery/WhatsApp Image 2026-12-25 at 3.28.03 AM.jpeg" alt="VCSir">
+                <img src="gallery/1 Dept of Geol Madras Univ Visit.jpeg" alt="Academic Activity">
+                <img src="gallery/1.jpeg" alt="Research Activity">
+                <img src="gallery/5.jpeg" alt="Conference">
+                <img src="gallery/8.jpeg" alt="University Event">
+                <img src="gallery/Benita iron ore mine visit.jpeg" alt="Academic Programme">
+                <img src="gallery/Best Univ Programme Officer NSS.jpeg" alt="Research Event">
+                <img src="gallery/Blood Donation NSS.jpeg" alt="images">
+                <img src="gallery/Clean & Green NSS.jpg" alt="images">
+                <img src="gallery/Earth Day April 2021.jpg" alt="images">
+                <img src="gallery/Felici 1.jpeg" alt="images">
+                <img src="gallery/Interaction.jpeg" alt="images">
+                <img src="gallery/NSS1.jpeg" alt="images">
+                <img src="gallery/NSS2.jpeg" alt="images">
+                <img src="gallery/NSS3.jpeg" alt="images">
+                <img src="gallery/NSS4.jpeg" alt="images">
+                <img src="gallery/NSS5.jpeg" alt="images">
+                <img src="gallery/Slide2.JPG" alt="images">
+                <img src="gallery/Slide3.JPG" alt="images">
+                <img src="gallery/Slide4.JPG" alt="images">
+                <img src="gallery/Springer Vol 1.jpeg" alt="images">
+                <img src="gallery/Stage.jpeg" alt="images">
+                <img src="gallery/Tiranga.jpeg" alt="images">
+                <img src="gallery/W1.jpeg" alt="images">
+                <img src="gallery/water.jpg" alt="images">
+                <img src="gallery/World Water Day.jpeg" alt="images">
+                <img src="gallery/World water Day.jpg" alt="images">
+                <img src="gallery/BestTeacher and AP scientist award.pptx" alt="images">
+            </div>
+
+        </div>
+
+    </section>
 
 
     <!-- Social Media Links -->
@@ -69,7 +171,7 @@
             f
         </a>
 
-        <a href="#" target="_blank" aria-label="Twitter">
+        <a href="https://x.com/sunitha_vangala" target="_blank" aria-label="Twitter">
             T
         </a>
 
@@ -79,6 +181,22 @@
 
         <a href="mailto:vangalasunitha@gmail.com" aria-label="Email">
             ✉
+        </a>
+
+        <a href="https://www.youtube.com/@exploregeosciences" target="_blank" rel="noopener noreferrer"
+            aria-label="YouTube">
+            ▶
+        </a>
+
+
+        <a href="https://www.instagram.com/vangala_sunitha9/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            ◎
+        </a>
+
+
+        <a href="https://vangalasunitha.blogspot.com/" target="_blank" rel="noopener noreferrer" aria-label="Blogspot">
+            ✍
         </a>
 
     </div>
@@ -97,9 +215,9 @@
                 <!-- Right side: Profile details -->
                 <div class="hero-content">
 
-                    <h3>PROFESSOR | RESEARCHER | ACADEMIC MENTOR</h3>
-
                     <h1>Dr. V. Sunitha</h1>
+
+                    <h3>PROFESSOR | RESEARCHER | ACADEMIC MENTOR</h3>
 
                     <h2>
                         Professor of Geology,
@@ -107,10 +225,19 @@
                     </h2>
 
                     <p>
-                        Professor and researcher working in environmental
-                        geochemistry, hydrogeochemistry, groundwater quality,
-                        health-risk assessment, remote sensing, GIS, and
-                        sustainable water-resource management.
+                        <b>Professor</b>
+                        <br>
+                        <b>Environmental geochemistry</b>
+                        <br>
+                        <b>Hydrogeochemistry</b>
+                        <br>
+                        <b>Groundwater Quality</b>
+                        <br>
+                        <b>Health-risk Assessment</b>
+                        <br>
+                        <b>Remote sensing and GIS</b>
+                        <br>
+                        <b>sustainable water-resource management</b>
                     </p>
 
                     <div class="hero-buttons">
@@ -119,7 +246,7 @@
                             Explore Research
                         </button>
 
-                        <a class="download-btn" href="files/sunitha_cv.pdf" download>
+                        <a class="download-btn" href="files/CV.pdf" download>
                             Download CV
                         </a>
 
@@ -599,8 +726,30 @@
                         </thead>
 
                         <tbody>
+
                             <tr>
                                 <td>1</td>
+                                <td>
+                                    Bioremediation of Heavy metals through
+                                    Geomicrobes from soil and Groundwater:
+                                    A case study around Tummalapalli Uranium
+                                    mining area, Kadapa, A.P.
+
+                                    <br><br>
+                                    <strong>SPG 1202L1003587</strong>
+                                </td>
+                                <td>29,70,000</td>
+                                <td>2022-2025</td>
+                                <td>
+                                    Department of Science and Technology
+                                    <br>
+                                    <strong>SERB: DST (SERB Power Grant)</strong>
+                                    <br>
+                                    New Delhi, India.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
                                 <td>
                                     Phosphate sorption on Kyanite and other
                                     Aluminium-rich minerals.
@@ -626,7 +775,7 @@
                             </tr>
 
                             <tr>
-                                <td>2</td>
+                                <td>3</td>
                                 <td>
                                     Geochemistry and health impact of fluoride
                                     in Groundwater in parts of Anantapur
@@ -641,28 +790,6 @@
                                     Department of Science and Technology
                                     <br>
                                     <strong>New Delhi, India.</strong>
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>3</td>
-                                <td>
-                                    Bioremediation of Heavy metals through
-                                    Geomicrobes from soil and Groundwater:
-                                    A case study around Tummalapalli Uranium
-                                    mining area, Kadapa, A.P.
-
-                                    <br><br>
-                                    <strong>SPG 1202L1003587</strong>
-                                </td>
-                                <td>29,70,000</td>
-                                <td>2022-2025</td>
-                                <td>
-                                    Department of Science and Technology
-                                    <br>
-                                    <strong>SERB: DST (SERB Power Grant)</strong>
-                                    <br>
-                                    New Delhi, India.
                                 </td>
                             </tr>
                         </tbody>
@@ -684,37 +811,37 @@
                         <tbody>
                             <tr>
                                 <td>1</td>
-                                <td>Editorial Board member in Frontiers in Water</td>
+                                <td>Frontiers in Water</td>
                             </tr>
                             <tr>
                                 <td>2</td>
-                                <td>Editorial Board member in American Journal of Water Science and Engineering</td>
+                                <td>American Journal of Water Science and Engineering</td>
                             </tr>
                             <tr>
                                 <td>3</td>
-                                <td>Editorial Board member in Journal of Earth Sciences</td>
+                                <td>Journal of Earth Sciences</td>
                             </tr>
                             <tr>
                                 <td>4</td>
-                                <td>Editorial Board member in West African Journal of Applied Ecology (WAJAE)</td>
+                                <td>West African Journal of Applied Ecology (WAJAE)</td>
                             </tr>
                             <tr>
                                 <td>5</td>
-                                <td>Editorial Board member in International Journal of Environmental Science &amp;
+                                <td>International Journal of Environmental Science &amp;
                                     Technology (IJESTR)</td>
                             </tr>
                             <tr>
                                 <td>6</td>
-                                <td>Editorial Board member in World Academic Publishing JCES, Hongkong.</td>
+                                <td>World Academic Publishing JCES, Hongkong.</td>
                             </tr>
                             <tr>
                                 <td>7</td>
-                                <td>Editorial Board member in Global Scholars Journal of Physical and applied Sciences
+                                <td>Global Scholars Journal of Physical and applied Sciences
                                     (GSJPAS)</td>
                             </tr>
                             <tr>
                                 <td>8</td>
-                                <td>Editorial Board member in International Journal of Environmental Science:
+                                <td>International Journal of Environmental Science:
                                     Development and Monitoring.</td>
                             </tr>
                         </tbody>
@@ -722,84 +849,74 @@
                 </div>
             </div>
         </section>
+
         <section class="page" id="reviewer-activities">
+
             <h1>Reviewer Activities</h1>
+
             <div class="content-card">
-                <div class="table-responsive">
-                    <table border="1px">
-                        <thead>
-                            <tr>
-                                <th>S. No.</th>
-                                <th>Reviewer Activity</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1</td>
-                                <td>Acted as a Reviewer for Elsevier Journals, Sustainable Water Resources Management.
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>2</td>
-                                <td>Acted as a Reviewer for Springer Journals, Energy, Ecology and Environment.</td>
-                            </tr>
-                            <tr>
-                                <td>3</td>
-                                <td>Acted as a Reviewer for International Journal of Earth Sciences and Engineering
-                                    (IJEE), ISSN-0974-5904.</td>
-                            </tr>
-                            <tr>
-                                <td>4</td>
-                                <td>Acted as a Reviewer for Journal of Civil Engineering and Science (JCES).</td>
-                            </tr>
-                            <tr>
-                                <td>5</td>
-                                <td>Acting as a Reviewer for International Journal of Environmental Science and
-                                    Technology (IJEST).</td>
-                            </tr>
-                            <tr>
-                                <td>6</td>
-                                <td>Acted as Reviewer for National Academy Science Letters.</td>
-                            </tr>
-                            <tr>
-                                <td>7</td>
-                                <td>Acted as a Reviewer for Water and Environment Journal (Wiley Group).</td>
-                            </tr>
-                            <tr>
-                                <td>8</td>
-                                <td>Acted as Reviewer for African Journal of Agricultural Research (AJAR).</td>
-                            </tr>
-                            <tr>
-                                <td>9</td>
-                                <td>Acted as Reviewer for Journal of Water Resource and Protection (JWARP).</td>
-                            </tr>
-                            <tr>
-                                <td>10</td>
-                                <td>Acted as Reviewer for Journal of Civil Engineering and Construction Technology
-                                    (JCECT).</td>
-                            </tr>
-                            <tr>
-                                <td>11</td>
-                                <td>Acted as a Reviewer for Polish Journal of Environmental Studies.</td>
-                            </tr>
-                            <tr>
-                                <td>12</td>
-                                <td>Acting as a Reviewer for Journal of Water Resource and Protection (JWARP).</td>
-                            </tr>
-                            <tr>
-                                <td>13</td>
-                                <td>Acting as Reviewer for Journal of Emerging Technologies and Innovative Research
-                                    (JETIR).</td>
-                            </tr>
-                            <tr>
-                                <td>14</td>
-                                <td>Environmental Sciences (GJAES).</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+
+                <ul class="specialization-list">
+
+                    <li>Elsevier Journals – <strong>Sustainable Water Resources Management</strong></li>
+
+                    <li>Elsevier Journals – <strong>Big Data and Earth Systems</strong></li>
+
+                    <li>Elsevier Journals – <strong>Cleaner Water</strong></li>
+
+                    <li>Elsevier Journals – <strong>Emerging Contaminants</strong></li>
+
+                    <li>Elsevier Journals – <strong>Environmental and Sustainability Indicators</strong></li>
+
+                    <li><strong>Environmental Challenges</strong></li>
+
+                    <li>Elsevier Journals – <strong>Process Safety and Environmental Journal</strong></li>
+
+                    <li>Elsevier Journals – <strong>Evolving Earth</strong></li>
+
+                    <li><strong>Geosystems and Environment</strong></li>
+
+                    <li>Elsevier Journals – <strong>Hydro Research</strong></li>
+
+                    <li>Elsevier Journals – <strong>Journal of Contaminant Hydrology</strong></li>
+
+                    <li><strong>Journal of Environmental Sciences</strong></li>
+
+                    <li><strong>Journal of Solid Earth Sciences</strong></li>
+
+                    <li>Springer Journals – <strong>Energy, Ecology and Environment</strong></li>
+
+                    <li>Elsevier Journals – <strong>Materials Today Proceedings Journal</strong></li>
+
+                    <li>Elsevier Journals – <strong>Journal of Saudi Society for Agricultural Sciences</strong></li>
+
+                    <li>Elsevier Journals – <strong>Journal of Environmental Chemical Engineering</strong></li>
+
+                    <li><strong>Journal of Civil Engineering and Science (JCES)</strong></li>
+
+                    <li><strong>International Journal of Environmental Science and Technology (IJEST)</strong></li>
+
+                    <li><strong>National Academy Science Letters</strong></li>
+
+                    <li><strong>Water and Environment Journal (Wiley Group)</strong></li>
+
+                    <li><strong>African Journal of Agricultural Research (AJAR)</strong></li>
+
+                    <li><strong>Journal of Water Resource and Protection (JWARP)</strong></li>
+
+                    <li><strong>Journal of Civil Engineering and Construction Technology (JCECT)</strong></li>
+
+                    <li><strong>Polish Journal of Environmental Studies</strong></li>
+
+                    <li><strong>Journal of Emerging Technologies and Innovative Research (JETIR)</strong></li>
+
+                </ul>
+
             </div>
+
         </section>
+
+
         <section class="page" id="workshops-webinars">
             <h1>Workshops, Webinars &amp; Faculty Development Programmes</h1>
             <div class="content-card">
@@ -812,6 +929,7 @@
                             </tr>
                         </thead>
                         <tbody>
+                            <!-- 2021 -->
                             <tr>
                                 <td>1</td>
                                 <td>National Webinar on “Miracle of Yoga and Meditation to cope up with Covid-19
@@ -862,6 +980,8 @@
                                 <td>Organized National Webinar On “Restore our Earth” on the eve of Earth Day, 22.4.2021
                                     at Yogi Vemana University, Kadapa.</td>
                             </tr>
+
+                            <!-- 2020 -->
                             <tr>
                                 <td>10</td>
                                 <td>Five days faculty Development programme on “Geospatial Technology and its
@@ -961,6 +1081,8 @@
                                 <td>Webinar on “Water Chemistry interpretation methods part-I” organized by Department
                                     of Geology, Government Arts College, Salem, Tamil Nadu 26 June 2020.</td>
                             </tr>
+
+                            <!-- 2019 -->
                             <tr>
                                 <td>28</td>
                                 <td>Faculty Development Programme on “Rural Immersion and Community Engagement” at Yogi
@@ -971,27 +1093,37 @@
                                 <td>Faculty Development Programme On “Personality Development and computer skills” at
                                     Yogi Vemana University, Kadapa during 24.2.2019 to 6.3.2019.</td>
                             </tr>
+
+                            <!-- 2015 -->
                             <tr>
                                 <td>30</td>
                                 <td>8th Refresher Course in “Environmental Studies”, (UGC, HRDC Sponsored), S.V
                                     University, Tirupati, June 1-20, 2015.</td>
                             </tr>
+
+                            <!-- 2008 -->
                             <tr>
                                 <td>31</td>
                                 <td>4th course on “Application of Geoinformatics in Disaster Management” (ISRO
                                     sponsored), Geological Survey of India, Hyderabad, 2008.</td>
                             </tr>
+
+                            <!-- 2006 -->
                             <tr>
                                 <td>32</td>
                                 <td>Participated in Role of Mathematical Modeling in Groundwater flow and mass
                                     transport, Department of Geology, Andhra University, Visakhapatnam, 2006.</td>
                             </tr>
+
+                            <!-- 2003 -->
                             <tr>
                                 <td>33</td>
                                 <td>ICP-MS (Inductively coupled plasma – mass spectrometry) and associated analytical
                                     techniques for geochemical, mineral exploration and environmental studies, National
                                     Geophysical Research Institute, Hyderabad, 2003.</td>
                             </tr>
+
+                            <!-- 2000 -->
                             <tr>
                                 <td>34</td>
                                 <td>ICP-AES, Principles and Applications in Environmental Geo-Sciences and oil
@@ -1002,6 +1134,7 @@
                 </div>
             </div>
         </section>
+
         <section class="page" id="invited-lectures">
             <h1>Invited Lectures / Resource Person / Session Chairs</h1>
             <div class="content-card">
@@ -1134,6 +1267,7 @@
                 </div>
             </div>
         </section>
+
         <section class="page" id="peer-reviewed">
             <h1>Peer-Reviewed Publications</h1>
             <div class="publication-section">
@@ -3206,25 +3340,254 @@
                 </div>
             </div>
         </section>
+        <!-- GROUP OF MINERALS -->
+        <section class="page" id="group-of-minerals">
+
+            <h1>Group Of Minerals</h1>
+
+            <div class="content-card">
+
+                <ol>
+                    <li>Amphibole Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1V350tB4M3EHGoaaI8S8tna65-03SBkJ6/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Feldspar Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1DUWDkSxWehKrmoNdoRhLzfvTVRSVRJWw/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Garnet Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1jjLsjgEa2xaxK_wMzkFFUjlthJaKRxVx/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Mica Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1BdAzBxrfDi9ylAErhDjZddIMKJV5vTZY/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Quartz Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/13bChX1voOrK8KDS_UnCEDIq-RyLfSgv8/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Olivine Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/15ksGoL83PQYp2PQqtkoa0xjQmH1qpwyo/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Pyroxene Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1ApskIJ42HivPio4uRD3heOBSgX5rMVur/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+
+                    <li>Zeolite Group Of Minerals -
+                        <a href="https://drive.google.com/file/d/1LGRAGVjxH3_8g1Rlu7U7OSapsJSmisLD/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">View Material</a>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+
+        <!-- GEOCHEMISTRY INTRODUCTION -->
+        <section class="page" id="geochemistry-introduction">
+
+            <h1>Geochemistry - Introduction</h1>
+
+            <div class="content-card">
+
+                <ol>
+                    <li>
+                        <a href="https://drive.google.com/file/d/1neWpUvVXUawlgvE6_Yrq9JJwyI0ZbS6M/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 1
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://drive.google.com/file/d/1smtK5VPOGGp8TQMsCuuGyWlh2oMa7qk3/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 2
+                        </a>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+
+        <!-- GEOCHEMISTRY PRINCIPLES -->
+        <section class="page" id="geochemistry-principles">
+
+            <h1>Geochemistry - Principles</h1>
+
+            <div class="content-card">
+
+                <ol>
+                    <li>
+                        <a href="https://drive.google.com/file/d/1_-Gpzcw2Hqb8yPNKL_b_a9cNMvs5Oz9Q/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material
+                        </a>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+
+        <!-- PETROLOGY -->
+        <section class="page" id="petrology">
+
+            <h1>Petrology</h1>
+
+            <div class="content-card">
+
+                <ol>
+                    <li>
+                        <a href="https://drive.google.com/file/d/1-d-QWSwxurdMJfA0Qg6IUUE67h2o-86f/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 1
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://drive.google.com/file/d/1PIJEMptUG96zfhuqq418CPUOOq4Y2hmG/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 2
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://drive.google.com/file/d/1_jKJg9d7IVdRi4Pk3X5zLPR6oMhZ9DIz/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 3
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://drive.google.com/file/d/1HOxD6bWOcUKRoeLayZC3MVml7wbVoOeO/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 4
+                        </a>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+
+        <!-- PHYSICAL PROPERTIES -->
+        <section class="page" id="physical-properties">
+
+            <h1>Physical Properties Of Minerals</h1>
+
+            <div class="content-card">
+
+                <ol>
+                    <li>
+                        <a href="https://drive.google.com/file/d/1N6NGhxXdmHnQpD3jsknhihVxhS82o2wq/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 1
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://drive.google.com/file/d/18lOG93lqyK_TFSj76E9b262hbpPLY7QZ/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">
+                            View Material 2
+                        </a>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
 
 
         <section class="page" id="contact">
+
             <h1>Contact</h1>
-            <div class="content-card">
-                <h2>Prof. V. Sunitha</h2>
-                <p>Department of Geology</p>
-                <p>Yogi Vemana University</p>
-                <p>Kadapa – 516005, Andhra Pradesh, India</p>
-                <p>Email: <a href="mailto:vangalasunitha@gmail.com">vangalasunitha@gmail.com</a></p>
-                <p>Academic Email: <a href="mailto:vangalasunitha@gmail.com">vangalasunitha@gmail.com</a></p>
-                <p><a href="https://orcid.org/0000-0002-4776-8477" target="_blank" rel="noopener noreferrer">ORCID
-                        Profile</a></p>
-                <p><a href="https://scholar.google.com/citations?user=xx5yJc4AAAAJ&amp;hl=en" target="_blank"
-                        rel="noopener noreferrer">Google Scholar Profile</a></p>
-                <p><a href="https://www.researchgate.net/profile/V-Sunitha" target="_blank"
-                        rel="noopener noreferrer">ResearchGate Profile</a></p>
+
+            <div class="contact-container">
+
+                <!-- LEFT SIDE: CONTACT INFORMATION -->
+                <div class="contact-info">
+
+                    <h2>Mail, Call or Meet in Person</h2>
+
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>
+                            <a href="mailto:vangala_sunitha@yahoo.com">
+                                vangala_sunitha@yahoo.com
+                            </a>
+                        </p>
+                        <p>
+                            <a href="mailto:vangalasunitha@gmail.com">
+                                vangalasunitha@gmail.com
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Call</h3>
+                        <p>
+                            <a href="tel:+919441117475">
+                                +91 94411 17475
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Meet in Person</h3>
+                        <p>
+                            <strong>Prof. Dr. V. Sunitha</strong>
+                        </p>
+                        <p>Professor, Department of Geology</p>
+                        <p>Yogi Vemana University</p>
+                        <p>Kadapa, Andhra Pradesh, India - 516005</p>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE: CONTACT FORM -->
+                <div class="contact-form">
+
+                    <h2>Contact Me</h2>
+
+                    <form id="visitorForm">
+
+                        <input type="text" id="visitorName" placeholder="Your Name" required>
+
+                        <input type="email" id="visitorEmail" placeholder="Your Email" required>
+
+                        <input type="text" id="visitorSubject" placeholder="Subject" required>
+
+                        <textarea id="visitorMessage" placeholder="Your Message" rows="5" required></textarea>
+
+                        <div class="captcha-box">
+                            <label for="captchaAnswer">
+                                15 + 13 =
+                            </label>
+
+                            <input type="number" id="captchaAnswer" placeholder="Enter Answer" required>
+                        </div>
+
+                        <button type="submit">SUBMIT</button>
+
+                    </form>
+
+                </div>
+
             </div>
+
         </section>
+
     </main>
     <footer class="footer">
         <p>© <span id="currentYear"></span> Dr. V. Sunitha. All Rights Reserved.</p>
