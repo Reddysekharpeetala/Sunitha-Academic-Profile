@@ -335,6 +335,7 @@ body {
 }
 
 .explore-btn,
+/* 27. DOWNLOAD BUTTON FINAL OVERRIDE */
 .download-btn {
     display: inline-block;
     padding: 15px 24px;
@@ -892,6 +893,11 @@ body {
 
 
 /* =========================================
+   20. ACADEMIC PROFILE AND RESEARCH METRICS
+   (Supplemental rules retained in their original cascade order.)
+========================================= */
+
+/* =========================================
    ACADEMIC PROFILE AND RESEARCH METRICS
 ========================================= */
 
@@ -1067,6 +1073,11 @@ body {
 /* =========================================
    FINAL RESPONSIVE + ACCESSIBILITY OVERRIDES
    Image-free academic home page
+========================================= */
+
+/* =========================================
+   21. THEME VARIABLES AND LATER COMPATIBILITY OVERRIDES
+   These later rules intentionally override earlier declarations at specific breakpoints.
 ========================================= */
 
 :root {
@@ -1580,6 +1591,7 @@ table {
    SOCIAL MEDIA LINKS
 ============================== */
 
+/* 22. SOCIAL MEDIA LINKS */
 .social-links {
     position: fixed;
     right: 15px;
@@ -1683,6 +1695,7 @@ table {
    GALLERY PAGE
 ============================== */
 
+/* 23. GALLERY */
 .gallery-description {
     color: #555;
     font-size: 17px;
@@ -1740,13 +1753,14 @@ table {
 }
 
 .gallery-track {
-    animation-duration: 50s;
+    animation-duration: 200s;
 }
 }
 
 
 /* Teaching Materials Dropdown */
 
+/* 24. LEGACY NAVIGATION SELECTORS (retained until dependency-free verification) */
 .nav-dropdown {
     position: relative;
 }
@@ -1832,6 +1846,7 @@ table {
 
 /* Teaching Materials Accordion */
 
+/* 25. TEACHING MATERIALS */
 .teaching-category {
     margin-bottom: 15px;
     scroll-margin-top: 100px;
@@ -1901,6 +1916,7 @@ table {
 
 /* CONTACT SECTION */
 
+/* 26. CONTACT SECTION */
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -2008,4 +2024,26 @@ table {
         padding: 20px;
     }
 
+}
+
+/* Download CV Button - Same Color as Explore Research */
+
+.download-btn {
+    background: #d79b25;
+    border: 2px solid #d79b25;
+    color: #02070c;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.download-btn:hover {
+    background: #efb33c;
+    border-color: #efb33c;
+    color: #02070c;
+    transform: translateY(-2px);
 }

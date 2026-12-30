@@ -1,8 +1,16 @@
 
 /* Navigation and page switching for the Dr. V. Sunitha website */
 
+// ========================================
+// 1. DOM CONTENT LOADED
+// Start website setup after the HTML has been loaded.
+// ========================================
 document.addEventListener("DOMContentLoaded", function () {
 
+    // ========================================
+    // 2. DOM ELEMENT SELECTION
+    // Get the elements used by navigation, pages and menus.
+    // ========================================
     const menuToggle = document.getElementById("menuToggle");
     const navMenu = document.getElementById("navMenu");
 
@@ -16,6 +24,10 @@ document.addEventListener("DOMContentLoaded", function () {
         "(hover: hover) and (pointer: fine)"
     );
 
+    // ========================================
+    // 3. CURRENT YEAR
+    // Keep the copyright year up to date.
+    // ========================================
     // Update footer year
     if (year) {
         year.textContent = new Date().getFullYear();
@@ -42,6 +54,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+    // ========================================
+    // 10. CONTACT FORM
+    // Validate the answer and open the visitor email in the default mail application.
+    // Note: this code currently uses mailto; it does not submit to Google Apps Script.
+    // ========================================
     // Contact Form Submission
 
     const visitorForm = document.getElementById("visitorForm");
@@ -87,7 +104,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // CLOSE DROPDOWNS AND NESTED SUBMENUS
     // ==========================================
 
-    function closeDropdowns(except) {
+    // 5. DROPDOWN MENU - Close all dropdowns except the one currently in use.
+        function closeDropdowns(except) {
 
         dropdowns.forEach(function (dropdown) {
 
@@ -130,7 +148,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // CLOSE MOBILE NAVIGATION
     // ==========================================
 
-    function closeMobileMenu() {
+    // 7. MOBILE MENU - Close the mobile navigation and reset its button state.
+        function closeMobileMenu() {
 
         if (navMenu) {
             navMenu.classList.remove("open");
@@ -178,7 +197,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Open the correct category from navigation buttons
 
-    function openTeachingCategory(targetId) {
+    // 11. OTHER FUNCTIONALITY - Open the teaching category linked from navigation.
+        function openTeachingCategory(targetId) {
 
         const targetElement = document.getElementById(targetId);
 
@@ -230,7 +250,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // DISPLAY SELECTED PAGE
     // ==========================================
 
-    function showPage(pageId) {
+    // 4. PAGE NAVIGATION - Show the selected page and update the active navigation item.
+        function showPage(pageId) {
 
         const target = document.getElementById(pageId);
 
@@ -271,6 +292,9 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
+    // ========================================
+    // 6. DESKTOP DROPDOWN POINTER HANDLING
+    // ========================================
     // ==========================================
     // DESKTOP MOUSE NAVIGATION
     // ==========================================
@@ -338,6 +362,9 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
+    // ========================================
+    // 8. MOBILE MENU BUTTON
+    // ========================================
     // ==========================================
     // MOBILE MENU BUTTON
     // ==========================================
@@ -395,6 +422,9 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
+    // ========================================
+    // 6. NESTED SUBMENU
+    // ========================================
     // ==========================================
     // NESTED SUBMENU CLICK
     // ==========================================
@@ -465,6 +495,10 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
+    // ========================================
+    // 8. OUTSIDE CLICK HANDLING
+    // Close open dropdowns when the user clicks outside navigation.
+    // ========================================
     // ==========================================
     // CLOSE DROPDOWNS WHEN CLICKING OUTSIDE
     // ==========================================
@@ -478,6 +512,9 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
+    // ========================================
+    // 9. ESCAPE KEY HANDLING
+    // ========================================
     // ==========================================
     // ESCAPE KEY CLOSES MENUS
     // ==========================================

@@ -13,6 +13,7 @@
 </head>
 
 <body>
+    <!-- 1. HEADER AND NAVIGATION -->
     <header class="header">
         <div class="container navbar"><a href="#home" class="logo" data-page="home">Dr. V. Sunitha</a>
             <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation"
@@ -51,8 +52,10 @@
                         <div class="submenu-container"><button type="button" class="submenu-toggle"
                                 aria-expanded="false">Research Guidance and Supervision ▸</button>
                             <div class="submenu-content"><button type="button" data-page="phd-awarded">PhD Awarded –
-                                    4</button><button type="button" data-page="phd-guidance">nPDF Guidance – 1</button>
-                                <button type="button">PhD Pursuing Guidance – 3</button>
+                                    4</button><button type="button" data-page="phd-guidance">NPDF Guidance – 1</button>
+                                <button type="button" data-page="phd-pursuing">
+                                    PhD Pursuing Guidance – 3
+                                </button>
                             </div>
                         </div>
                         <button type="button" data-page="research-projects">Research Projects</button>
@@ -73,7 +76,7 @@
                     <div class="dropdown-content">
 
                         <button type="button" data-page="group-of-minerals">
-                            Group Of Minerals
+                            Minerology
                         </button>
 
                         <div class="submenu-container">
@@ -106,16 +109,13 @@
                     </div>
                 </div>
 
-
-
-
                 <button class="nav-link" type="button" data-page="contact">CONTACT</button>
             </nav>
         </div>
     </header>
 
 
-    <!-- Gallery Page -->
+    <!-- 2. GALLERY SECTION (kept in its original DOM position to avoid changing page behavior) -->
     <section class="page" id="gallery">
 
         <h1>Gallery</h1>
@@ -129,10 +129,12 @@
             <div class="gallery-track">
 
                 <!-- First set of images -->
+                <img src="gallery/Jagananna.png" alt="Jagan Mama">
                 <img src="gallery/WhatsApp Image 2026-12-25 at 3.28.03 AM.jpeg" alt="VCSir">
                 <img src="gallery/1 Dept of Geol Madras Univ Visit.jpeg" alt="Academic Activity">
                 <img src="gallery/1.jpeg" alt="Research Activity">
                 <img src="gallery/5.jpeg" alt="Conference">
+                <img src="gallery/New.jpeg" alt="Jagan Mama">
                 <img src="gallery/8.jpeg" alt="University Event">
                 <img src="gallery/Benita iron ore mine visit.jpeg" alt="Academic Programme">
                 <img src="gallery/Best Univ Programme Officer NSS.jpeg" alt="Research Event">
@@ -201,8 +203,10 @@
 
     </div>
 
+    <!-- 3. MAIN WEBSITE PAGES -->
     <main class="main-content">
 
+        <!-- 4. HOME PAGE -->
         <section class="page active" id="home">
 
             <div class="hero-container">
@@ -225,8 +229,6 @@
                     </h2>
 
                     <p>
-                        <b>Professor</b>
-                        <br>
                         <b>Environmental geochemistry</b>
                         <br>
                         <b>Hydrogeochemistry</b>
@@ -259,6 +261,7 @@
         </section>
 
 
+        <!-- 5. ABOUT AND ACADEMIC PROFILE -->
         <section class="page" id="profile">
 
             <h1>Academic Profile</h1>
@@ -290,9 +293,6 @@
                     Oxford, Ohio, USA, during 2016–2017.
                 </p>
 
-            </div>
-
-            <div class="about-card">
 
                 <p>
                     Achieved M.Sc. in Geology in 1997 from Sri Venkateswara University, Tirupati,
@@ -521,9 +521,15 @@
         </section>
 
 
+        <!-- 6. EDUCATION AND QUALIFICATIONS -->
         <section class="page" id="qualifications">
             <h1>Educational Qualifications</h1>
             <div class="about-card">
+                 <div class="qualification-item">
+                    <h3>PDF. Raman Postdoctoral Fellowship</h3>
+                    <p>Dept of Geology, Environmental Earth Sciences, Miami University, Oxford, Ohio USA: Dr. Mark
+                        P.Krekeler 2016-2017</p>
+                </div>
                 <div class="qualification-item">
                     <h3>Ph.D. – Applied Geochemistry</h3>
                     <p>Osmania University, Hyderabad – 2004</p>
@@ -540,14 +546,9 @@
                     <h3>B.Sc. – Geology, Physics and Chemistry</h3>
                     <p>Sri Krishnadevaraya University – 1995</p>
                 </div>
-                <div class="qualification-item">
-                    <h3>PDF. Raman Postdoctoral Fellowship</h3>
-                    <p>Dept of Geology, Environmental Earth Sciences, Miami University, Oxford, Ohio USA: Dr. Mark
-                        P.Krekeler 2016-2017</p>
-
-                </div>
             </div>
         </section>
+        <!-- 7. PROFESSIONAL EXPERIENCE -->
         <section class="page" id="experience">
             <h1>Professional Experience</h1>
             <div class="about-card">
@@ -602,6 +603,7 @@
                 </div>
             </div>
         </section>
+        <!-- 8. AREAS OF SPECIALIZATION -->
         <section class="page" id="specialization">
             <h1>Areas of Specialization</h1>
             <div class="about-card">
@@ -613,6 +615,7 @@
                 </ul>
             </div>
         </section>
+        <!-- 9. RESEARCH INTERESTS -->
         <section class="page" id="research-interests">
             <h1>Research Interests</h1>
             <div class="content-card">
@@ -628,6 +631,7 @@
                 </ul>
             </div>
         </section>
+        <!-- 10. PHD AWARDED -->
         <section class="page" id="phd-awarded">
             <h1>PhD Awarded – 4</h1>
             <div class="content-card">
@@ -681,6 +685,7 @@
                 </div>
             </div>
         </section>
+        <!-- 11. PHD GUIDANCE -->
         <section class="page" id="phd-guidance">
             <h1>PhD Guidance – 1</h1>
             <div class="content-card">
@@ -709,6 +714,52 @@
                 </div>
             </div>
         </section>
+
+        <!-- 12. PHD PURSUING -->
+        <section class="page" id="phd-pursuing">
+    <h1>PhD Pursuing – 3</h1>
+
+    <div class="content-card">
+        <div class="table-responsive">
+            <table border="1px">
+                <thead>
+                    <tr>
+                        <th>S. No.</th>
+                        <th>Name of Research Scholar</th>
+                        <th>Fellowship / Position</th>
+                        <th>Title of Research</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+        <!-- 13. RESEARCH PROJECTS -->
         <section class="page" id="research-projects">
             <h1>Research Projects</h1>
 
@@ -797,6 +848,7 @@
                 </div>
             </div>
         </section>
+        <!-- 14. EDITORIAL BOARD MEMBERSHIPS -->
         <section class="page" id="editorial-board">
             <h1>Editorial Board Memberships</h1>
             <div class="content-card">
@@ -850,6 +902,7 @@
             </div>
         </section>
 
+        <!-- 15. REVIEWER ACTIVITIES -->
         <section class="page" id="reviewer-activities">
 
             <h1>Reviewer Activities</h1>
@@ -917,6 +970,7 @@
         </section>
 
 
+        <!-- 16. WORKSHOPS, WEBINARS AND FDPS -->
         <section class="page" id="workshops-webinars">
             <h1>Workshops, Webinars &amp; Faculty Development Programmes</h1>
             <div class="content-card">
@@ -1135,6 +1189,7 @@
             </div>
         </section>
 
+        <!-- 17. INVITED LECTURES AND SESSION CHAIRS -->
         <section class="page" id="invited-lectures">
             <h1>Invited Lectures / Resource Person / Session Chairs</h1>
             <div class="content-card">
@@ -1268,6 +1323,7 @@
             </div>
         </section>
 
+        <!-- 18. PEER-REVIEWED PUBLICATIONS -->
         <section class="page" id="peer-reviewed">
             <h1>Peer-Reviewed Publications</h1>
             <div class="publication-section">
@@ -2074,6 +2130,7 @@
                 </div>
             </div>
         </section>
+        <!-- 19. BOOKS -->
         <section class="page" id="books">
             <h1>Books</h1>
             <div class="publication-section">
@@ -2111,6 +2168,7 @@
                 </div>
             </div>
         </section>
+        <!-- 20. EDITED BOOKS -->
         <section class="page" id="edited-books">
             <h1>Edited Books</h1>
             <div class="publication-section">
@@ -2146,6 +2204,7 @@
             </div>
         </section>
 
+        <!-- 21. BOOK CHAPTERS -->
         <section class="page" id="book-chapters">
             <h1>Book Chapters</h1>
             <div class="publication-section">
@@ -2242,6 +2301,7 @@
             </div>
         </section>
 
+        <!-- 22. CONFERENCE PROCEEDINGS -->
         <section class="page" id="conference-proceedings">
             <h1>Conference Proceedings</h1>
             <div class="publication-section">
@@ -2269,6 +2329,7 @@
                 </div>
             </div>
         </section>
+        <!-- 23. OTHER ARTICLES -->
         <section class="page" id="other-articles">
             <h1>Other Articles</h1>
             <div class="publication-section">
@@ -2347,6 +2408,7 @@
         </section>
 
 
+        <!-- 24. INTERNATIONAL AND NATIONAL CONFERENCE PRESENTATIONS -->
         <section class="page" id="international-presentations">
             <h1>International & National Conference Presentations</h1>
 
@@ -2629,6 +2691,7 @@
         </section>
 
 
+        <!-- 25. NATIONAL CONFERENCE PRESENTATIONS -->
         <section class="page" id="national-presentations">
             <h1>National Conference Presentations</h1>
 
@@ -3283,6 +3346,7 @@
         </section>
 
 
+        <!-- 26. NEWSPAPER ARTICLES -->
         <section class="page" id="newspaper-articles">
             <h1>Newspaper Articles</h1>
 
@@ -3341,6 +3405,7 @@
             </div>
         </section>
         <!-- GROUP OF MINERALS -->
+        <!-- 27. TEACHING MATERIALS - MINEROLOGY -->
         <section class="page" id="group-of-minerals">
 
             <h1>Group Of Minerals</h1>
@@ -3394,6 +3459,7 @@
 
 
         <!-- GEOCHEMISTRY INTRODUCTION -->
+        <!-- 28. TEACHING MATERIALS - GEOCHEMISTRY INTRODUCTION -->
         <section class="page" id="geochemistry-introduction">
 
             <h1>Geochemistry - Introduction</h1>
@@ -3421,6 +3487,7 @@
 
 
         <!-- GEOCHEMISTRY PRINCIPLES -->
+        <!-- 29. TEACHING MATERIALS - GEOCHEMISTRY PRINCIPLES -->
         <section class="page" id="geochemistry-principles">
 
             <h1>Geochemistry - Principles</h1>
@@ -3441,6 +3508,7 @@
 
 
         <!-- PETROLOGY -->
+        <!-- 30. TEACHING MATERIALS - PETROLOGY -->
         <section class="page" id="petrology">
 
             <h1>Petrology</h1>
@@ -3482,6 +3550,7 @@
 
 
         <!-- PHYSICAL PROPERTIES -->
+        <!-- 31. TEACHING MATERIALS - PHYSICAL PROPERTIES OF MINERALS -->
         <section class="page" id="physical-properties">
 
             <h1>Physical Properties Of Minerals</h1>
@@ -3508,6 +3577,7 @@
         </section>
 
 
+        <!-- 32. CONTACT SECTION -->
         <section class="page" id="contact">
 
             <h1>Contact</h1>
@@ -3589,6 +3659,7 @@
         </section>
 
     </main>
+    <!-- 33. FOOTER -->
     <footer class="footer">
         <p>© <span id="currentYear"></span> Dr. V. Sunitha. All Rights Reserved.</p>
     </footer>
